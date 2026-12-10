@@ -20,7 +20,7 @@ export default function Contact() {
 
   return (
     <>
-      <PageHeader title="Contact" description="Get in touch!" />
+      <PageHeader title="Contact" />
       <p className="mb-6 max-w-2xl">
         I’m always happy to talk about physics — research, projects or collaborations, especially around quantum devices and topological systems. Email is the
         quickest way to reach me.

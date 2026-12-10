@@ -15,7 +15,7 @@ export default function Blog() {
 
   return (
     <>
-      <PageHeader title="Blog" description="Notes and writing." />
+      <PageHeader title="Blog" />
       {posts.length === 0 ? (
         <p className="text-muted">Nothing here yet. Check back soon.</p>
       ) : (

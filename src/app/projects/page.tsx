@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function Works() {
   return (
     <>
-      <PageHeader title="Works" description="Publications, research and course projects. Select a card for details." />
+      <PageHeader title="Works" />
       <section aria-labelledby="cat-publications" className="mb-12">
         <h2 id="cat-publications" className="mb-6 border-b border-divider pb-2 text-right text-[1.5rem] leading-tight font-light text-muted">
           Publications

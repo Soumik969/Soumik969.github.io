@@ -15,7 +15,7 @@ export default function CV() {
 
   return (
     <>
-      <PageHeader title="CV" description="My curriculum vitae." />
+      <PageHeader title="CV" />
 
       <div className="mb-6 flex flex-wrap gap-3">
         <a href={pdf} download className="btn btn-primary">
