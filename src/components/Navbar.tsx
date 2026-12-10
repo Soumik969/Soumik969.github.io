@@ -13,7 +13,7 @@ import { ThemeToggle } from "./ThemeToggle";
 /** `also`: other sections that count as this item for the active highlight. */
 export const navItems: { label: string; href: string; also?: string[] }[] = [
   { label: "About", href: "/" },
-  { label: "Projects", href: "/projects/" },
+  { label: "Works", href: "/projects/" },
   { label: "CV", href: "/cv/" },
   { label: "Photos", href: "/photos/", also: ["/travels/", "/food/"] },
   { label: "Blog", href: "/blog/" },

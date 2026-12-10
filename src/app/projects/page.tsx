@@ -1,18 +1,25 @@
 import type { Metadata } from "next";
 import { PageHeader } from "@/components/PageHeader";
 import { ProjectCard } from "@/components/ProjectCard";
+import { PublicationList } from "@/components/PublicationList";
 import { projectCategories, projects } from "@/content/projects";
 
 export const metadata: Metadata = {
-  title: "Projects",
-  description: "Research and course projects by Soumik Sahoo.",
+  title: "Works",
+  description: "Publications, research and course projects by Soumik Sahoo.",
   alternates: { canonical: "projects/" },
 };
 
-export default function Projects() {
+export default function Works() {
   return (
     <>
-      <PageHeader title="Projects" description="Research projects and course projects. Select a card for details." />
+      <PageHeader title="Works" description="Publications, research and course projects. Select a card for details." />
+      <section aria-labelledby="cat-publications" className="mb-12">
+        <h2 id="cat-publications" className="mb-6 border-b border-divider pb-2 text-right text-[1.5rem] leading-tight font-light text-muted">
+          Publications
+        </h2>
+        <PublicationList />
+      </section>
       {projectCategories.map((cat) => (
         <section key={cat} aria-labelledby={`cat-${cat.toLowerCase().replace(/\s+/g, "-")}`} className="mb-12">
           <h2

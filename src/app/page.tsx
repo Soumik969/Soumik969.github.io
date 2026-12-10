@@ -5,6 +5,7 @@ import { Profile } from "@/components/Profile";
 import { SocialLinks } from "@/components/SocialLinks";
 import { profile } from "@/content/profile";
 import { projects } from "@/content/projects";
+import { publications } from "@/content/publications";
 
 export const metadata: Metadata = { alternates: { canonical: "./" } };
 
@@ -32,6 +33,14 @@ export default function About() {
           (2023 – 2027), pursuing an Honors in Physics.
         </p>
         <p>{profile.researchInterests}</p>
+        <p className="overflow-hidden rounded-lg border border-divider bg-tint px-4 py-3 text-[0.95rem]">
+          <span className="mr-2 font-medium text-accent">New</span>
+          Our preprint{" "}
+          <a href={publications[0].url} target="_blank" rel="noopener noreferrer">
+            {publications[0].title}
+          </a>{" "}
+          with Prof. Thomas Schmidt&apos;s group (University of Luxembourg) is on arXiv.
+        </p>
         <p>Currently, I am working on:</p>
         <ul className="mb-4 list-disc space-y-2.5 pl-6 marker:text-muted">
           {current.map((p) => (
@@ -47,7 +56,7 @@ export default function About() {
 
       <div className="mt-6 flex flex-wrap gap-3">
         <Link href="/projects/" className="btn btn-primary">
-          View projects
+          View works
         </Link>
         <Link href="/cv/" className="btn btn-outline">
           See my CV

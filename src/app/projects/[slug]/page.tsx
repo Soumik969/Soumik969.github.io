@@ -71,7 +71,7 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
 
       <p className="mt-12">
         <Link href="/projects/" className="link inline-flex items-center gap-2">
-          <ArrowLeftIcon size={16} /> All projects
+          <ArrowLeftIcon size={16} /> All works
         </Link>
       </p>
     </article>

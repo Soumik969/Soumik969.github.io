@@ -56,7 +56,7 @@ export const projects: Project[] = [
     people: ["Prof. Thomas Schmidt"],
     kind: "Research internship",
     institution: "Department of Physics and Materials Science, University of Luxembourg",
-    note: "Manuscript in preparation",
+    note: "Preprint on arXiv (arXiv:2512.03797)",
     details: [
       "Developed a Green’s-function theory of superconductivity induced in magnetic topological-insulator (MTI) thin films by an s-wave superconductor, deriving normal and anomalous propagators to fourth order in tunneling and proving that odd orders vanish by fermion parity.",
       "Evaluated kernels by k_z contour integration and resummed all even orders via the Dyson equation into a frequency-dependent 8 × 8 BdG Hamiltonian, revealing rank-one, orbital-selective pairing.",
@@ -64,6 +64,7 @@ export const projects: Project[] = [
       "Identified the chiral topological-superconductor phase (|N| = 1, chiral Majorana edge modes).",
     ],
     keywords: ["Green’s functions", "proximity effect", "topological insulators", "BdG Hamiltonian", "Chern number", "Majorana edge modes"],
+    links: [{ label: "Paper on arXiv", href: "https://arxiv.org/abs/2512.03797" }],
   },
   {
     slug: "non-hermitian-topology",
