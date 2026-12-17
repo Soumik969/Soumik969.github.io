@@ -39,7 +39,6 @@ export default function About() {
         </p>
         <p>{profile.researchInterests}</p>
         <p className="overflow-hidden rounded-lg border border-divider bg-tint px-4 py-3 text-[0.95rem]">
-          <span className="mr-2 font-medium text-accent">New</span>
           Our paper{" "}
           <a href={paper.url} target="_blank" rel="noopener noreferrer">
             {paper.title}
