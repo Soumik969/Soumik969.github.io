@@ -2,15 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHeader } from "@/components/PageHeader";
 import { Profile } from "@/components/Profile";
-import { SocialLinks } from "@/components/SocialLinks";
 import { profile } from "@/content/profile";
-import { projects } from "@/content/projects";
 import { publications } from "@/content/publications";
 
 export const metadata: Metadata = { alternates: { canonical: "./" } };
 
 export default function About() {
-  const current = projects.filter((p) => p.category === "Research" && p.ongoing);
+  const paper = publications[0];
 
   return (
     <article>
@@ -25,54 +23,34 @@ export default function About() {
       <Profile />
 
       <div className="prose-page">
+        <p>Welcome!</p>
         <p>
-          I&apos;m an undergraduate in Engineering Physics at{" "}
+          I&apos;m Soumik, an undergraduate in Engineering Physics at{" "}
           <a href={profile.instituteUrl} target="_blank" rel="noopener noreferrer">
             IIT Bombay
           </a>{" "}
           (2023 – 2027), pursuing an Honors in Physics.
         </p>
+        <p>
+          For my B.Tech thesis I work with Prof. Uditendu Mukhopadhyay and Prof. Suddhasatta Mahapatra on{" "}
+          <Link href="/projects/quantum-dots/">characterization and readout of gate-defined quantum dots</Link>, measuring devices in a dilution refrigerator.
+          From June to December 2026 I worked with Prof. Thomas Schmidt at the University of Luxembourg on{" "}
+          <Link href="/projects/mti-superconductivity/">induced superconductivity in magnetic topological-insulator thin films</Link>.
+        </p>
         <p>{profile.researchInterests}</p>
         <p className="overflow-hidden rounded-lg border border-divider bg-tint px-4 py-3 text-[0.95rem]">
           <span className="mr-2 font-medium text-accent">New</span>
           Our paper{" "}
-          <a href={publications[0].url} target="_blank" rel="noopener noreferrer">
-            {publications[0].title}
+          <a href={paper.url} target="_blank" rel="noopener noreferrer">
+            {paper.title}
           </a>{" "}
           with Prof. Thomas Schmidt&apos;s group (University of Luxembourg) is on arXiv and in revision at Physical Review B.
         </p>
-        <p>Currently, I am working on:</p>
-        <ul className="mb-4 list-disc space-y-2.5 pl-6 marker:text-muted">
-          {current.map((p) => (
-            <li key={p.slug}>
-              <Link href={`/projects/${p.slug}/`}>{p.title}</Link>
-              <span className="block text-[0.9rem] leading-snug text-muted">
-                with {p.people.join(" & ")} · {p.institution.split(", ").pop()}
-              </span>
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      <div className="mt-6 flex flex-wrap gap-3">
-        <Link href="/projects/" className="btn btn-primary">
-          View works
-        </Link>
-        <Link href="/cv/" className="btn btn-outline">
-          See my CV
-        </Link>
-      </div>
-
-      <section className="clear-both mt-12 text-center" aria-label="Elsewhere">
-        <SocialLinks size={26} className="justify-center gap-6" />
-        <p className="mt-4 text-sm text-muted">
-          The best way to reach me is by email at{" "}
-          <a href={`mailto:${profile.emails.personal}`} className="link">
-            {profile.emails.personal}
-          </a>
-          .
+        <p>
+          More about my work is on the <Link href="/projects/">Works</Link> page and in my <Link href="/cv/">CV</Link>. When I&apos;m not doing physics, I
+          travel and take <Link href="/photos/">photos</Link>.
         </p>
-      </section>
+      </div>
     </article>
   );
 }
