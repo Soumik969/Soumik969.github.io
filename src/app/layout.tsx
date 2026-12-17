@@ -15,7 +15,7 @@ const roboto = Roboto({
 });
 
 const description =
-  "Soumik Sahoo is an Engineering Physics student at IIT Bombay working on experimental quantum devices, quantum transport, superconductivity, topological and non-Hermitian systems, and computational physics.";
+  "Soumik Sahoo is an Engineering Physics student at IIT Bombay working on experimental quantum devices: readout and coherence of solid-state qubits in semiconductor quantum dots and superconducting circuits, and superconducting and topological phases.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(`${SITE_URL}/`),
@@ -44,9 +44,9 @@ export const metadata: Metadata = {
     siteName: "Soumik Sahoo",
     title: "Soumik Sahoo — Engineering Physics, IIT Bombay",
     description,
-    images: [{ url: "og.png", width: 1200, height: 630, alt: "Soumik Sahoo — Engineering Physics, IIT Bombay" }],
+    images: [{ url: "og.jpg", width: 1200, height: 630, alt: "Soumik Sahoo — Engineering Physics, IIT Bombay" }],
   },
-  twitter: { card: "summary_large_image", images: ["og.png"] },
+  twitter: { card: "summary_large_image", images: ["og.jpg"] },
   robots: { index: true, follow: true },
   // Proves to Google Search Console that this site is ours.
   verification: { google: "MRdxZNo1olt7uNfHEC4HZncK3unN5pzgbn2-bJPsjog" },
@@ -70,7 +70,7 @@ const jsonLd = {
   affiliation: { "@type": "CollegeOrUniversity", name: profile.institute, url: profile.instituteUrl },
   alumniOf: { "@type": "CollegeOrUniversity", name: profile.institute },
   sameAs: [profile.github],
-  knowsAbout: ["Quantum devices", "Quantum transport", "Superconductivity", "Topological insulators", "Non-Hermitian physics", "Computational physics"],
+  knowsAbout: ["Quantum devices", "Semiconductor quantum dots", "Qubit readout", "Superconductivity", "Topological insulators", "Quantum transport"],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
