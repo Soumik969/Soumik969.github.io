@@ -35,11 +35,11 @@ export default function About() {
         <p>{profile.researchInterests}</p>
         <p className="overflow-hidden rounded-lg border border-divider bg-tint px-4 py-3 text-[0.95rem]">
           <span className="mr-2 font-medium text-accent">New</span>
-          Our preprint{" "}
+          Our paper{" "}
           <a href={publications[0].url} target="_blank" rel="noopener noreferrer">
             {publications[0].title}
           </a>{" "}
-          with Prof. Thomas Schmidt&apos;s group (University of Luxembourg) is on arXiv.
+          with Prof. Thomas Schmidt&apos;s group (University of Luxembourg) is on arXiv and in revision at Physical Review B.
         </p>
         <p>Currently, I am working on:</p>
         <ul className="mb-4 list-disc space-y-2.5 pl-6 marker:text-muted">

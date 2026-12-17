@@ -21,5 +21,5 @@ export const profile = {
   /** The same CV on Google Drive, for viewing in the browser. */
   cvDriveUrl: "https://drive.google.com/file/d/1tbqN5EJOrrzsoAyIzM-qcC_IzSl5zGDi/view?usp=sharing",
   researchInterests:
-    "My research interests center on semiconductor spin qubits and superconducting qubits, particularly their design, control, readout, and coherence. I am interested in experimental quantum-device physics and in understanding how device materials and architecture shape qubit performance and scalability. I am particularly interested in how experimental characterization can inform improvements in qubit fidelity and reliable operation.",
+    "My research interests are in experimental quantum devices: readout and coherence of solid-state qubits in semiconductor quantum dots and superconducting circuits, and low-temperature transport in hybrid and 2D-material devices with superconducting or topological phases. I have hands-on experience with millikelvin charge sensing and with RF and on-chip readout of gate-defined quantum dots, and a theory background in proximity-induced superconductivity and nanoscale transport.",
 };
