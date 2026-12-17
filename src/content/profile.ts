@@ -19,7 +19,7 @@ export const profile = {
   githubHandle: "Soumik969",
   cvPath: `/cv/Soumik_Sahoo_CV.pdf?v=${process.env.NEXT_PUBLIC_CV_VERSION ?? "1"}`,
   /** The same CV on Google Drive, for viewing in the browser. */
-  cvDriveUrl: "https://drive.google.com/file/d/1kDL3IHEUvSndy0vfisbh6qRqPWgJq6C0/view?usp=sharing",
+  cvDriveUrl: "https://drive.google.com/file/d/1tbqN5EJOrrzsoAyIzM-qcC_IzSl5zGDi/view?usp=sharing",
   researchInterests:
     "My research interests center on semiconductor spin qubits and superconducting qubits, particularly their design, control, readout, and coherence. I am interested in experimental quantum-device physics and in understanding how device materials and architecture shape qubit performance and scalability. I am particularly interested in how experimental characterization can inform improvements in qubit fidelity and reliable operation.",
 };
