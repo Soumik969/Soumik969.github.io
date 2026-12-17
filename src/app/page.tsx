@@ -31,12 +31,6 @@ export default function About() {
           </a>{" "}
           (2023 – 2027), pursuing an Honors in Physics.
         </p>
-        <p>
-          For my B.Tech thesis I work with Prof. Uditendu Mukhopadhyay and Prof. Suddhasatta Mahapatra on{" "}
-          <Link href="/projects/quantum-dots/">characterization and readout of gate-defined quantum dots</Link>, measuring devices in a dilution refrigerator.
-          From June to December 2026 I worked with Prof. Thomas Schmidt at the University of Luxembourg on{" "}
-          <Link href="/projects/mti-superconductivity/">induced superconductivity in magnetic topological-insulator thin films</Link>.
-        </p>
         <p>{profile.researchInterests}</p>
         <p className="overflow-hidden rounded-lg border border-divider bg-tint px-4 py-3 text-[0.95rem]">
           Our paper{" "}
